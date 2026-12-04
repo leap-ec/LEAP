@@ -33,6 +33,7 @@ dependencies = [
     "omegaconf~=2.3.0",
     "pandas",
     "rich~=13.0.0",
+    "rustworkx~=0.18.1",
     "scipy",
     "toolz~=0.12.0"
 ]
